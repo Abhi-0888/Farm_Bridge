@@ -239,6 +239,16 @@
       "address": "pune",
       "avatar": "https://ui-avatars.com/api/?name=a&background=3b82f6&color=fff",
       "createdAt": "2025-12-01"
+    },
+    {
+      "id": "a0ab",
+      "name": "a",
+      "email": "ram@gmail.com",
+      "password": "buyer123",
+      "phone": "9876543210",
+      "address": "pune",
+      "avatar": "https://ui-avatars.com/api/?name=a&background=3b82f6&color=fff",
+      "createdAt": "2025-12-15"
     }
   ],
   "orders": [
